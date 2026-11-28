@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>KINRA | Performance Club, Brooklyn</title>
+    <meta name="description" content="A concept website for a premium performance gym in Brooklyn: strength, conditioning, boxing, speed and recovery, with a live timetable, program finder and memberships." />
+    <meta property="og:title" content="KINRA | Performance Club, Brooklyn" />
+    <meta property="og:description" content="Train like the hour counts. A concept gym experience by Zain Ali Arif." />
+    <meta property="og:image" content="/img/barbell-woman.webp" />
+    <meta name="theme-color" content="#0b0b0a" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="/img/barbell-woman.webp" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <div class="loader" aria-hidden="true">
+      <div class="loader__word js-loader-word">KINRA</div>
+      <div class="loader__bar"><i class="js-loader-bar"></i></div>
+      <div class="loader__num"><span class="js-loader-num">00</span></div>
+    </div>
+
+    <div class="progress" aria-hidden="true"><i class="js-progress"></i></div>
+    <div class="cursor" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="nav__logo" href="#top" aria-label="KINRA, home">KINRA<span>Performance Club</span></a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#programs">Programs</a>
+        <a href="#club">The club</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#coaches">Coaches</a>
+        <a href="#membership">Membership</a>
+      </nav>
+      <div class="nav__right">
+        <a class="btn btn--lime magnetic nav__cta" href="#trial"><span>Free trial</span></a>
+        <button class="burger js-burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+      </div>
+    </header>
+    <div class="menu" id="menu" hidden>
+      <a href="#programs"><small>01</small>Programs</a>
+      <a href="#club"><small>02</small>The club</a>
+      <a href="#timetable"><small>03</small>Timetable</a>
+      <a href="#coaches"><small>04</small>Coaches</a>
+      <a href="#membership"><small>05</small>Membership</a>
+      <a href="#trial" class="menu__cta">Book a free class →</a>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <!-- Hero: the word is a window onto the photo, and the camera flies through it -->
+      <section class="hero" id="top">
+        <div class="hero__stage">
+          <img class="hero__photo" src="/img/barbell-woman.webp" alt="An athlete setting up for a heavy barbell lift in a dark gym" fetchpriority="high" />
+          <div class="hero__mask js-hero-mask" aria-hidden="true">
+            <span class="hero__word js-hero-word"><b>K</b><b>I</b><b>N</b><b>R</b><b>A</b></span>
+          </div>
+          <div class="hero__shade"></div>
+          <div class="hero__copy">
+            <p class="kicker">Performance club · Brooklyn, NY</p>
+            <h1 class="hero__title">Train like the hour <em>counts.</em></h1>
+            <div class="hero__ctas">
+              <a class="btn btn--lime magnetic" href="#trial"><span>Book a free class</span></a>
+              <a class="btn btn--ghost" href="#programs"><span>See the programs</span></a>
+            </div>
+          </div>
+          <ul class="hero__facts" aria-label="The club in numbers">
+            <li><b>05:00</b><span>Doors open</span></li>
+            <li><b>10</b><span>Max per class</span></li>
+            <li><b>5</b><span>Programs</span></li>
+          </ul>
+          <p class="hero__hint js-hero-hint">Scroll</p>
+        </div>
+      </section>
+
+      <!-- Ticker -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__row js-ticker" data-dir="-1"><span>Strength</span><i>✚</i><span>Conditioning</span><i>✚</i><span>Fight club</span><i>✚</i><span>Speed lab</span><i>✚</i><span>Recovery</span><i>✚</i><span>Strength</span><i>✚</i><span>Conditioning</span><i>✚</i><span>Fight club</span><i>✚</i><span>Speed lab</span><i>✚</i><span>Recovery</span><i>✚</i></div>
+        <div class="ticker__row ticker__row--outline js-ticker" data-dir="1"><span>No mirrors to pose in</span><i>●</i><span>Coaches who know your name</span><i>●</i><span>Plans, not guesses</span><i>●</i><span>No mirrors to pose in</span><i>●</i><span>Coaches who know your name</span><i>●</i><span>Plans, not guesses</span><i>●</i></div>
+      </div>
+
+      <!-- Manifesto: lines stretch open as they arrive -->
+      <section class="manifesto sec">
+        <p class="kicker kicker--dim">01 · Why KINRA</p>
+        <h2 class="manifesto__lines">
+          <span class="js-stretch">Not a gym</span>
+          <span class="js-stretch">you wander.</span>
+          <span class="js-stretch lime">A club that</span>
+          <span class="js-stretch lime">coaches you.</span>
+        </h2>
+        <div class="manifesto__grid">
+          <p class="manifesto__text">Every session is planned, coached and logged. You walk in, a coach knows what you lifted last week, and the plan on the board was written for the hour you have.</p>
+          <figure class="tilt-img"><img src="/img/plate-45-sm.webp" srcset="/img/plate-45-sm.webp 640w, /img/plate-45.webp 1400w" sizes="(max-width: 760px) 90vw, 40vw" alt="Close-up of a 45-pound weight plate" loading="lazy" width="1400" height="934" /></figure>
+        </div>
+      </section>
+
+      <!-- Programs: stacking cards -->
+      <section class="programs sec" id="programs" aria-labelledby="programs-title">
+        <div class="sec__head">
+          <p class="kicker kicker--dim">02 · Programs</p>
+          <h2 id="programs-title" class="title js-vel">Five ways<br />to get better.</h2>
+        </div>
+        <div class="stack js-stack"></div>
+      </section>
+
+      <!-- The club: 3D gallery -->
+      <section class="club sec" id="club" aria-labelledby="club-title">
+        <div class="sec__head">
+          <p class="kicker kicker--dim">03 · The club</p>
+          <h2 id="club-title" class="title js-vel">24,000 sq ft.<br /><span class="lime">Zero filler.</span></h2>
+        </div>
+        <div class="club__grid">
+          <figure class="zone zone--a"><img src="/img/dark-machines.webp" alt="Rows of strength machines in a dark, modern gym" loading="lazy" width="2200" height="1467" /><figcaption><b>The floor</b>Racks, platforms and machines</figcaption></figure>
+          <figure class="zone zone--b"><img src="/img/pullup-bw.webp" alt="Black and white photo of a man doing pull-ups" loading="lazy" width="1400" height="2100" /><figcaption><b>The rig</b>Gymnastics and pull-up stations</figcaption></figure>
+          <figure class="zone zone--c"><img src="/img/sparring-grey.webp" alt="Two people training with pads" loading="lazy" width="1400" height="933" /><figcaption><b>Fight room</b>Full-size ring and 12 bags</figcaption></figure>
+          <figure class="zone zone--d"><img src="/img/sprint-blocks.webp" alt="A sprinter pushing off starting blocks on a red track" loading="lazy" width="1400" height="933" /><figcaption><b>The track</b>60 m indoor lanes</figcaption></figure>
+          <figure class="zone zone--e"><img src="/img/cold-swim.webp" alt="A man swimming in icy water" loading="lazy" width="1400" height="933" /><figcaption><b>Recovery lab</b>Cold plunge and sauna</figcaption></figure>
+        </div>
+        <p class="note">Concept club: the space and numbers are fictional.</p>
+      </section>
+
+      <!-- Timetable -->
+      <section class="timetable sec sec--bone" id="timetable" aria-labelledby="tt-title">
+        <div class="sec__head sec__head--row">
+          <div>
+            <p class="kicker kicker--ink">04 · Timetable</p>
+            <h2 id="tt-title" class="title title--ink js-vel">This week<br />at KINRA.</h2>
+          </div>
+          <p class="tt__clock">Brooklyn time <b class="js-ny-clock">--:--</b></p>
+        </div>
+        <div class="tt__days js-days" role="tablist" aria-label="Choose a day"></div>
+        <div class="tt__filters js-tt-filters" role="group" aria-label="Filter by program"></div>
+        <ol class="tt__list js-tt-list" aria-live="polite"></ol>
+        <p class="tt__empty js-tt-empty" hidden>No classes of that type on this day. Try another day.</p>
+        <p class="note note--ink">Bookings in this concept are saved on your device only.</p>
+      </section>
+
+      <!-- Program finder -->
+      <section class="finder sec" aria-labelledby="finder-title">
+        <div class="finder__box">
+          <p class="kicker">05 · Program finder</p>
+          <h2 id="finder-title" class="title js-vel">Not sure<br />where to start?</h2>
+          <div class="finder__progress"><i class="js-q-bar"></i></div>
+          <div class="finder__stage js-quiz" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- Coaches -->
+      <section class="coaches sec" id="coaches" aria-labelledby="coaches-title">
+        <div class="sec__head">
+          <p class="kicker kicker--dim">06 · Coaches</p>
+          <h2 id="coaches-title" class="title js-vel">The people<br />in your corner.</h2>
+        </div>
+        <div class="coaches__grid js-coaches"></div>
+        <p class="note">Fictional coaches for a design concept.</p>
+      </section>
+
+      <!-- First four weeks -->
+      <section class="weeks sec" aria-labelledby="weeks-title">
+        <div class="sec__head">
+          <p class="kicker kicker--dim">07 · Your first month</p>
+          <h2 id="weeks-title" class="title js-vel">Four weeks,<br /><span class="lime">mapped out.</span></h2>
+        </div>
+        <div class="weeks__wrap">
+          <div class="weeks__rail"><i class="js-weeks-fill"></i></div>
+          <ol class="weeks__list">
+            <li><span>Week 1</span><h3>Assess</h3><p>A movement screen, baseline lifts and a talk about your goals.</p></li>
+            <li><span>Week 2</span><h3>Learn</h3><p>The beginner track: the big lifts, the bag and the rower, coached slowly.</p></li>
+            <li><span>Week 3</span><h3>Build</h3><p>Your own plan starts. Small, steady loading and your first full classes.</p></li>
+            <li><span>Week 4</span><h3>Test</h3><p>Re-test the baselines and set the next eight weeks together.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Membership -->
+      <section class="plans sec sec--bone" id="membership" aria-labelledby="plans-title">
+        <div class="sec__head sec__head--row">
+          <div>
+            <p class="kicker kicker--ink">08 · Membership</p>
+            <h2 id="plans-title" class="title title--ink js-vel">Pick your<br />pace.</h2>
+          </div>
+          <div class="switch js-billing" role="group" aria-label="Billing">
+            <button type="button" class="is-on" data-bill="monthly">Monthly</button>
+            <button type="button" data-bill="annual">Annual <em>−15%</em></button>
+          </div>
+        </div>
+        <div class="plans__grid js-plans"></div>
+        <p class="note note--ink">Concept prices in USD.</p>
+      </section>
+
+      <!-- FAQ -->
+      <section class="faq sec" aria-labelledby="faq-title">
+        <div class="sec__head">
+          <p class="kicker kicker--dim">09 · Questions</p>
+          <h2 id="faq-title" class="title js-vel">Good<br />questions.</h2>
+        </div>
+        <div class="faq__list js-faq"></div>
+      </section>
+
+      <!-- Trial CTA -->
+      <section class="trial" id="trial" aria-labelledby="trial-title">
+        <img class="trial__bg" src="/img/industrial-gym.webp" alt="" loading="lazy" width="2200" height="1467" />
+        <div class="trial__inner">
+          <h2 id="trial-title" class="trial__title"><span class="js-stretch">Your first</span><span class="js-stretch lime">class is</span><span class="js-stretch">on us.</span></h2>
+          <form class="trial__form js-trial" novalidate>
+            <label class="field"><span>Name</span><input name="name" type="text" autocomplete="name" /></label>
+            <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" /></label>
+            <label class="field"><span>Program</span><select name="program" class="js-trial-program"></select></label>
+            <button class="btn btn--lime magnetic" type="submit"><span>Claim my free class</span></button>
+            <p class="trial__status" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__big" aria-hidden="true">KINRA</div>
+      <div class="footer__cols">
+        <div><h3>Visit</h3><p>Wythe Avenue<br />Brooklyn, NY</p></div>
+        <div><h3>Hours</h3><p>Mon–Fri 05:00–23:00<br />Sat–Sun 07:00–20:00</p></div>
+        <div><h3>Club</h3><p><a href="#programs">Programs</a><br /><a href="#timetable">Timetable</a><br /><a href="#membership">Membership</a></p></div>
+      </div>
+      <div class="footer__bottom">
+        <p>A concept website. The club, coaches, classes and prices are fictional. Photography from <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a>.</p>
+        <p>Designed and built by <a href="https://zainaliarif.com" target="_blank" rel="noopener noreferrer">Zain Ali Arif</a></p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
