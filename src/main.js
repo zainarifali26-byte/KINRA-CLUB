@@ -55,12 +55,22 @@ runLoader().then(() => {
 
 window.addEventListener("load", () => ScrollTrigger.refresh());
 
-// Lazy images can change the page height late (mostly on phones): re-measure once they land.
+// Lazy images: fade them in when they land, stop the placeholder shimmer,
+// and re-measure scroll positions in case the page height changed.
 let refreshTimer;
-document.querySelectorAll("img").forEach((im) => {
-  if (im.complete) return;
+document.querySelectorAll("main img").forEach((im) => {
+  const frame = im.closest(".pcard__media, .zone, .coach__face, .tilt-img, .result__card");
+  const done = () => {
+    im.classList.remove("is-pending");
+    im.classList.add("is-ready");
+    if (frame) frame.style.animation = "none";
+  };
+  if (im.complete && im.naturalWidth) return done();
+  im.classList.add("is-pending");
   im.addEventListener("load", () => {
+    done();
     clearTimeout(refreshTimer);
     refreshTimer = setTimeout(() => ScrollTrigger.refresh(), 250);
   }, { once: true });
+  im.addEventListener("error", done, { once: true });
 });

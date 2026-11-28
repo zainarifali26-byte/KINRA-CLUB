@@ -95,6 +95,27 @@ main:focus {
 .lime {
   color: var(--lime);
 }
+/* Images fade in once loaded; their frames show a quiet placeholder meanwhile */
+img.is-pending {
+  opacity: 0;
+}
+img.is-ready {
+  opacity: 1;
+  transition: opacity 0.6s ease-out;
+}
+.pcard__media,
+.zone,
+.coach__face,
+.tilt-img,
+.result__card {
+  background: linear-gradient(110deg, var(--coal) 30%, var(--coal-2) 50%, var(--coal) 70%) 0 0 / 200% 100%;
+  animation: shimmer 1.6s linear infinite;
+}
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
 
 /* ===== 3. Type ===== */
 .kicker {

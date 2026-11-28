@@ -27,7 +27,7 @@ export function renderPrograms() {
   $(".js-stack").innerHTML = PROGRAMS.map(
     (p, i) => `
     <article class="pcard" id="program-${p.id}">
-      <div class="pcard__media"><img src="${img(p.img)}" alt="${p.name} training at KINRA" loading="lazy" width="1400" height="900" /><span class="pcard__num">0${i + 1} / 05</span></div>
+      <div class="pcard__media"><img src="${img(p.img, true)}" srcset="${img(p.img, true)} 640w, ${img(p.img)} 1100w" sizes="(min-width: 900px) 55vw, 92vw" alt="${p.name} training at KINRA" loading="lazy" width="1100" height="1400" /><span class="pcard__num">0${i + 1} / 05</span></div>
       <div class="pcard__body">
         <span class="pcard__tag">${p.tag}</span>
         <h3>${p.name}</h3>
